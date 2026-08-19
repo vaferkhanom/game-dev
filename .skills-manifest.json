@@ -1,0 +1,192 @@
+[
+  {
+    "skill": "phaser-core",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "phaser-arcade-physics",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "audio-and-sound",
+    "category": "game-dev",
+    "description": "Use this skill when adding audio or sound to a Phaser 4 game. Covers loading audio, playing sounds, music, volume, spatial audio, Web Audio API, and SoundManager. Triggers on: sound, audio, music, volume, mute."
+  },
+  {
+    "skill": "game-engine",
+    "category": "game-dev",
+    "description": "Expert skill for building web-based game engines and games using HTML5, Canvas, WebGL, and JavaScript. Use when asked to create games, build game engines, implement game physics, handle collision detection, set up game loops, manage sprites, add game controls, or work with 2D/3D rendering. Covers techniques for platformers, breakout-style games, maze games, tilemaps, audio, multiplayer via WebRTC, and publishing games."
+  },
+  {
+    "skill": "game-development",
+    "category": "game-dev",
+    "description": "Use when implementing game animations, player feedback, character movement, or interactive entertainment in Unity, Unreal, or other game engines."
+  },
+  {
+    "skill": "card-game",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "game-ui-ux",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "level-design",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "audio-design",
+    "category": "game-dev",
+    "description": ">"
+  },
+  {
+    "skill": "game-designer",
+    "category": "game-dev",
+    "description": "Use when designing game feel, player feedback systems, or when creating animations that enhance gameplay and player satisfaction."
+  },
+  {
+    "skill": "threejs-gameplay-systems",
+    "category": "game-dev",
+    "description": "Build and iterate playable Three.js game systems. Combines starter scaffold creation, architecture, game design, level design, gameplay implementation, combat/encounter design, and game-feel tuning (hitstop, screenshake, easing, impact feedback). Use for first playable slices, new Vite/TypeScript/Three.js game setup, design briefs, core loops, level/arena/track/wave/hole/puzzle design, game loops, entity systems, input, collision/physics, scoring, objectives, audio hooks, camera, controls, difficulty, feedback, juice, and maintainable structure."
+  },
+  {
+    "skill": "threejs-game-ui-designer",
+    "category": "game-dev",
+    "description": "Design premium Three.js game UI. Use for HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion."
+  },
+  {
+    "skill": "threejs-aaa-graphics-builder",
+    "category": "game-dev",
+    "description": "Upgrade Three.js games from basic/prototype visuals to premium AAA-inspired browser graphics. Combines art-direction critique, procedural model building, technical art, mandatory external asset sourcing decisions, threejs-3d-generator assets, threejs-image-generator concept/texture workflows, scene visual polish, material/texture libraries, world prop kits, shaders, VFX readability, render budgets, LOD/instancing, render pipeline, and visual scorecard gates. For premium games with characters, vehicles, ships, weapons, buildings, signature props, skies, textures, decals, logos, icons, or GUI art, load the relevant generator skills before deciding procedural assets are enough."
+  },
+  {
+    "skill": "godot-gdscript-patterns",
+    "category": "game-dev",
+    "description": "Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices."
+  },
+  {
+    "skill": "godot-master",
+    "category": "game-dev",
+    "description": "Consolidated expert library for professional Godot 4.7+ game and application development. Orchestrates 92 Domain Skills through architectural workflows, anti-pattern catalogs, performance budgets, and Server API patterns. Use when: (1) starting a new Godot project, (2) designing game or app architecture, (3) building entity/component systems, (4) debugging performance or physics issues, (5) choosing between 2D/3D approaches, (6) implementing multiplayer, (7) optimizing draw calls or script time, (8) porting between platforms, (9) migrating from 4.6 to 4.7. Primary entry point for ALL Godot development tasks. Keywords: Godot 4.7, AreaLight3D, HDR, Asset Store, godot-master."
+  },
+  {
+    "skill": "build-mobile-threejs-games",
+    "category": "game-dev",
+    "description": "Build, tune, or test a Three.js game for mobile web. Use for touch movement, action controls, target selection, touch inventory, safe areas, portrait/landscape layouts, responsive HUD, battery/performance budgets, and real mobile browser QA."
+  },
+  {
+    "skill": "author-game-levels",
+    "category": "game-dev",
+    "description": "Author or revise readable, flat-world Three.js game levels. Use for movement and camera routes, collision and navigation, encounter zones, landmarks, objectives, pickups, motivated lighting, visibility, deterministic level data, or desktop and mobile playthrough verification."
+  },
+  {
+    "skill": "build-game-audio-feedback",
+    "category": "game-dev",
+    "description": "Design or implement responsive audio feedback for a Three.js or web game. Use for action sounds, combat layers, music states, spatial audio, mix priorities, mute controls, accessibility, mobile audio unlock, and audio performance."
+  },
+  {
+    "skill": "build-game-camera-controls",
+    "category": "game-dev",
+    "description": "Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls, and camera regression tests."
+  },
+  {
+    "skill": "build-game-changelog",
+    "category": "game-dev",
+    "description": "Design, implement, backfill, audit, and release in-game changelogs with contiguous versioning, deployment provenance, menu-state navigation, accessible toggle, close, and Escape behavior, and responsive release-ledger UI. Use when Codex needs to add or revise a changelog or version screen in a game, reconstruct release history from deployments and Git, define version-bump rules, keep displayed versions synchronized with live builds, or test changelog mechanics across desktop and mobile."
+  },
+  {
+    "skill": "build-game-inventory",
+    "category": "game-dev",
+    "description": "Build or repair game inventory, loot, equipment, tooltips, drag-and-drop, persistence, and progression systems. Use for item schemas, pickup flows, stack rules, equipment slots, atomic swaps, save migration, and no-loss regression testing."
+  },
+  {
+    "skill": "build-game-map-editor",
+    "category": "game-dev",
+    "description": "Build, extend, or audit production-linked browser map editors for Three.js and isometric games. Use when Codex needs to create a private director view, derive a versioned editor document from authored placements, add outliner, layer, selection, drag, snap, inspector, or camera controls, expose enemy aggro, leash, or patrol overlays, implement local draft import, export, undo, and reset, secure an editor route with IP and password sessions, or validate and release a map editor without mutating live gameplay data."
+  },
+  {
+    "skill": "build-game-monster-system",
+    "category": "game-dev",
+    "description": "Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts, procedural or imported creature rigs, semantic joints and sockets, hurtboxes and attack volumes, combat animation states, enemy-runtime adapters, LODs, deterministic review fixtures, and validating that every monster follows one shared system."
+  },
+  {
+    "skill": "build-hybrid-game-assets",
+    "category": "game-dev",
+    "description": "Plan, create, integrate, or audit a hybrid asset pipeline for a Three.js or web game. Use when choosing among imported meshes, procedural 3D geometry, AI-generated reference art, 2D UI media, sprites, VFX, and performance-ready runtime asset delivery."
+  },
+  {
+    "skill": "build-rigged-game-assets",
+    "category": "game-dev",
+    "description": "Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation library, sockets, collision contracts, separate character equipment, optimized runtime files, catalog media, and an interactive moveset inspector. Use when generating or importing FBX/GLB game actors; defining character-versus-monster asset requirements; separating swords, shields, helmets, armor, or stowed gear; adding idle, walk, run, attack, hit, dodge, block, cast, or death clips; wiring an asset into gameplay; or adding action and equipment controls plus deterministic tests to a game asset catalog."
+  },
+  {
+    "skill": "create-game-vfx",
+    "category": "game-dev",
+    "description": "Create readable, performance-safe Three.js game visual effects. Use for attacks, impacts, damage feedback, status effects, spell trails, particles, shaders, telegraphs, quality tiers, and reduced-motion alternatives."
+  },
+  {
+    "skill": "design-game-encounters",
+    "category": "game-dev",
+    "description": "Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and difficulty validation."
+  },
+  {
+    "skill": "optimize-threejs-games",
+    "category": "game-dev",
+    "description": "Profile, diagnose, and improve Three.js or WebGL game performance without regressing gameplay. Use for frame-time drops, CPU/GPU pressure, draw calls, texture and geometry budgets, animation loops, adaptive quality, mobile performance, and browser performance verification."
+  },
+  {
+    "skill": "ship-web-games",
+    "category": "game-dev",
+    "description": "Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes, rollback readiness, and cleanup of temporary QA resources."
+  },
+  {
+    "skill": "test-playable-web-games",
+    "category": "game-dev",
+    "description": "Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, regression testing, controls, accessibility, responsive/mobile testing, save flows, console checks, performance smoke tests, and release verification."
+  },
+  {
+    "skill": "build-threejs-enemy-systems",
+    "category": "game-dev",
+    "description": "Build or refactor reusable, data-driven enemy archetype and moveset systems for Three.js action games. Use for enemy content schemas, model and rig conventions, combat move timing and contact contracts, runtime state boundaries, placeholder fallbacks, deterministic fixtures, or production playthrough validation."
+  },
+  {
+    "skill": "build-threejs-scroll-worlds",
+    "category": "game-dev",
+    "description": "Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across authored chapters. Use for 3D scrollytelling, scroll-driven WebGL worlds, camera journeys, interactive portfolios, product stories, exhibitions, explainers, game or film microsites, spatial narratives, and multi-scene websites where native scroll should travel through one continuous place. Not limited to landing pages."
+  },
+  {
+    "skill": "gamekit",
+    "category": "game-dev",
+    "description": "Integrate Game Center features using GameKit. Use when authenticating GKLocalPlayer, checking player restrictions, submitting leaderboard scores, reporting achievements, implementing real-time or turn-based matchmaking, handling GKMatch data, showing the Game Center dashboard or access point, adding challenges and friend invitations, saving game data, or verifying player identity on a server."
+  },
+  {
+    "skill": "threejs",
+    "category": "game-dev",
+    "description": "Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials, GLTF loading, controls, performance). Helpful for designers shipping 3D UI moments."
+  },
+  {
+    "skill": "threejs-animation",
+    "category": "game-dev",
+    "description": "Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or blending animations."
+  },
+  {
+    "skill": "threejs-landscape",
+    "category": "game-dev",
+    "description": "Build a live Three.js landscape that stays quiet behind a subject — a noise heightfield on a polar grid so resolution follows the lens, ground coloured by slope and moisture rather than by texture, instanced GPU grass whose wind costs nothing on the CPU, scattered stones, a gradient sky dome, a star field you can actually see, and a time-of-day system that cross-fades instead of cutting. Use for hero backdrops, product stages, scroll worlds, or any scene where a building, object, or figure has to sit in a place rather than float on a gradient."
+  },
+  {
+    "skill": "threejs-towers",
+    "category": "game-dev",
+    "description": "Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas, castles, domes and spires from parameters instead of mesh files, hip roofs with flying eaves driven by a single profile function, and a clipping-plane build animation where everything below a rising line is finished work and scaffolding stands above it. Use for construction studies, architectural title sequences, procedural landmarks, or any hero object that should build itself rather than fade in."
+  },
+  {
+    "skill": "threejs-weather",
+    "category": "game-dev",
+    "description": "Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a storm that is the rain leaned on rather than a second system, lightning on its own light with thunder scheduled by distance, snow that blows up into blizzards and keeps settling until the ground goes white, wet ground with puddles and splashes, and looping ambience that has no seam. Use for scene atmosphere, seasonal states, hero backdrops, or any world where clear/rain/storm/snow needs to be a control the viewer can turn."
+  }
+]
